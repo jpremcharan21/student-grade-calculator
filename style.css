@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2ff;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 320px;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #bbb;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174bb5;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}
